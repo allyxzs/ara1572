@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Demarcation stages overview",
+      "kind": "land",
+      "level": 5,
+      "status": "partial",
+      "evidence": 3
+    },
+    {
+      "name": "Consultation protocol basics",
+      "kind": "consultation",
+      "level": 5,
+      "status": "unknown",
+      "evidence": 0
+    },
+    {
+      "name": "Differentiated health care",
+      "kind": "health",
+      "level": 4,
+      "status": "partial",
+      "evidence": 2
+    },
+    {
+      "name": "Intercultural education rights",
+      "kind": "education",
+      "level": 3,
+      "status": "known",
+      "evidence": 4
+    },
+    {
+      "name": "Language revitalization support",
+      "kind": "language",
+      "level": 3,
+      "status": "partial",
+      "evidence": 1
+    },
+    {
+      "name": "Territory protection against invasion",
+      "kind": "land",
+      "level": 5,
+      "status": "unknown",
+      "evidence": 1
+    }
+  ]
+}
